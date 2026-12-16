@@ -5,20 +5,20 @@
 האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
 טלפון: 03-6022210 · דוא״ל: info@razore.co.il
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-lifesaver/): מדריך לציבור על רעש, קרינה, זיהום אוויר, אסבסט, ריח, קרקע, מים, אי חום ותאורה: הסברים מבוססי מקורות רשמיים ומחקר, כלים אינטראקטיביים ושאלו את המומחה.
+- [דף הבית](https://lifesaver.co.il/): מדריך לציבור על רעש, קרינה, זיהום אוויר, אסבסט, ריח, קרקע, מים, אי חום ותאורה: הסברים מבוססי מקורות רשמיים ומחקר, כלים אינטראקטיביים ושאלו את המומחה.
 
 ## עמודים עיקריים
 
-- [מפגעים](https://liranraz99-netizen.github.io/razore-lifesaver/hazards.html): כל מדריכי LifeSaver במקום אחד: רעש, קרינה, זיהום אוויר, אסבסט, ריח, קרקע, מים, אי חום, תאורה וראדון.
-- [כלים](https://liranraz99-netizen.github.io/razore-lifesaver/tools.html): חידון ״מה המפגע שלי?״, סרגל דציבלים, מפת מקורות קרינה בבית, רשימת תיוג לתלונה ומילון מונחים.
-- [מן המחקר](https://liranraz99-netizen.github.io/razore-lifesaver/research.html): תקצירים בעברית פשוטה למחקרים ולדוחות על רעש, קרינה, איכות אוויר, ראדון, אסבסט, אי חום ותאורה, עם מראה מקום מלא ו־DOI.
-- [מצגות](https://liranraz99-netizen.github.io/razore-lifesaver/slides.html): מצגות הדרכה לציבור על רעש, קרינה והגשת תלונות, לדפדוף באתר ולהורדה כ־PDF.
-- [סרטונים](https://liranraz99-netizen.github.io/razore-lifesaver/videos.html): סרטונים קצרים בעברית עם כתוביות ותמלול: סקר קרינה, רעש הולם, רעש כבישים, מיקרו־אקלים ומי נגר.
-- [שאלות נפוצות](https://liranraz99-netizen.github.io/razore-lifesaver/faq.html): 45 שאלות ותשובות על מפגעים סביבתיים בבית ובשכונה: למי פונים, מה מותר, מה אומר החוק ומתי צריך בדיקה מקצועית.
-- [שאלו את המומחה](https://liranraz99-netizen.github.io/razore-lifesaver/expert.html): ד״ר לירן רז, מנכ״ל קבוצת רזאור, חוקר שדות מגנטיים ומודד קרינה בעל היתר. שלחו שאלה על רעש, קרינה, אוויר, קרקע ומים, ונחזור אליכם.
+- [מפגעים](https://lifesaver.co.il/hazards.html): כל מדריכי LifeSaver במקום אחד: רעש, קרינה, זיהום אוויר, אסבסט, ריח, קרקע, מים, אי חום, תאורה וראדון.
+- [כלים](https://lifesaver.co.il/tools.html): חידון ״מה המפגע שלי?״, סרגל דציבלים, מפת מקורות קרינה בבית, רשימת תיוג לתלונה ומילון מונחים.
+- [מן המחקר](https://lifesaver.co.il/research.html): תקצירים בעברית פשוטה למחקרים ולדוחות על רעש, קרינה, איכות אוויר, ראדון, אסבסט, אי חום ותאורה, עם מראה מקום מלא ו־DOI.
+- [מצגות](https://lifesaver.co.il/slides.html): מצגות הדרכה לציבור על רעש, קרינה והגשת תלונות, לדפדוף באתר ולהורדה כ־PDF.
+- [סרטונים](https://lifesaver.co.il/videos.html): סרטונים קצרים בעברית עם כתוביות ותמלול: סקר קרינה, רעש הולם, רעש כבישים, מיקרו־אקלים ומי נגר.
+- [שאלות נפוצות](https://lifesaver.co.il/faq.html): 45 שאלות ותשובות על מפגעים סביבתיים בבית ובשכונה: למי פונים, מה מותר, מה אומר החוק ומתי צריך בדיקה מקצועית.
+- [שאלו את המומחה](https://lifesaver.co.il/expert.html): ד״ר לירן רז, מנכ״ל קבוצת רזאור, חוקר שדות מגנטיים ומודד קרינה בעל היתר. שלחו שאלה על רעש, קרינה, אוויר, קרקע ומים, ונחזור אליכם.
 
 ## מידע נוסף
 
-- [מפת האתר](https://liranraz99-netizen.github.io/razore-lifesaver/sitemap.xml)
-- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-lifesaver/accessibility.html)
-- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-lifesaver/privacy.html)
+- [מפת האתר](https://lifesaver.co.il/sitemap.xml)
+- [הצהרת נגישות](https://lifesaver.co.il/accessibility.html)
+- [מדיניות פרטיות](https://lifesaver.co.il/privacy.html)
